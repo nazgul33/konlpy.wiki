@@ -1,6 +1,6 @@
 # Windows support
 
-KoNLPy is currently incompatible with Windows.
+KoNLPy's compatibility with Windows is not checked yet.
 However, if you would still like to put in some effort you can try the following.
 
 1. Install the following Python packages from Christoph Gohlke's Windows Binaries:
