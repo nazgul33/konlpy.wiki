@@ -1,0 +1,10 @@
+# Windows support
+
+KoNLPy is currently incompatible with Windows.
+However, if you would still like to put in some effort you can try the below.
+
+1. Install the following Python packages from Christoph Gohlke's Windows Binaries:
+(win-amd64 for 64-bit Windows, win32 for 32-bit Windows)
+
+- jpype1 0.5.5.2
+- regex 2014.05.17
