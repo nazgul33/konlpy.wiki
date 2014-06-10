@@ -1,4 +1,4 @@
-# Windows support
+### Windows support
 
 KoNLPy's compatibility with Windows is not checked yet.
 However, if you would still like to put in some effort you can try the following.
