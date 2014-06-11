@@ -1,6 +1,6 @@
 ### 국회 발의 의안 워드 클라우드 그리기
 
-[동물보호법 일부개정법률안](http://pokr.kr/bill/1904882)의 [원문 텍스트](http://pokr.kr/bill/1904882/text)를 다운로드하여 주요 명사 추출 후 워드 클라우드를 그림.
+[동물보호법 일부개정법률안](http://pokr.kr/bill/1904882)의 [원문 텍스트](http://pokr.kr/bill/1904882/text)를 다운로드하여 주요 명사를 추출하면 워드 클라우드를 그릴 수 있다.
 
     from collections import Counter
     import urllib
