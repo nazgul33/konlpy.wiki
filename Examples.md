@@ -33,7 +33,7 @@
 
     text = get_bill_text('1904882')
     tags = get_tags(text, konlpy.Hannanum())
-    pytagcloud.create_tag_image(tags, filename, fontname='NanumGothic_Coding')
+    pytagcloud.create_tag_image(tags, filename, fontname='Nanum Gothic Coding')
 
 > PyTagCloud는 [한국어 지원이 되는 버젼](https://github.com/e9t/PyTagCloud)을 사용해야함 (2014년 6월 11일 현재, [pull request](https://github.com/atizo/PyTagCloud/pull/19) 보내놓은 상태).
 
