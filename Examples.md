@@ -3,7 +3,6 @@
     from collections import Counter
     import urllib
     import random
-    import webbrowser
 
     import konlpy
     from lxml import html
@@ -26,13 +25,10 @@
         return [{ 'color': color(), 'tag': n, 'size': c*multiplier }\
                     for n, c in count.most_common(ntags)]
 
-    def draw_cloud(tags, filename, fontname='NanumGothic_Coding'):
-        pytagcloud.create_tag_image(tags, filename, fontname=fontname)
-        webbrowser.open(filename)
 
     text = get_bill_text('1904882')
     tags = get_tags(text, konlpy.Hannanum())
-    draw_cloud(tags, 'wordcloud.png')
+    pytagcloud.create_tag_image(tags, filename, fontname='NanumGothic_Coding')
 
 
 
