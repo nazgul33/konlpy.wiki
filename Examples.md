@@ -1,5 +1,7 @@
 ### 국회 발의 의안 워드 클라우드 그리기
 
+[대한민국 정치의 모든 것](http://pokr.kr)에서 2013년 5월에 발의된 [동물보호법 일부개정법률안](http://pokr.kr/bill/1904882)의 [원문 텍스트](http://pokr.kr/bill/1904882/text)를 다운로드하여 주요 명사를 추출한 후 워드 클라우드를 그림.
+
     from collections import Counter
     import urllib
     import random
