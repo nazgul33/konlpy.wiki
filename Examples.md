@@ -13,7 +13,6 @@
     from lxml import html
     import pytagcloud
 
-
     r = lambda: random.randint(0,255)
     color = lambda: (r(), r(), r())
 
@@ -30,10 +29,10 @@
         return [{ 'color': color(), 'tag': n, 'size': c*multiplier }\
                     for n, c in count.most_common(ntags)]
 
-
+    konlpy.init_jvm()
     text = get_bill_text('1904882')
     tags = get_tags(text, konlpy.Hannanum())
-    pytagcloud.create_tag_image(tags, filename, fontname='Nanum Gothic Coding')
+    pytagcloud.create_tag_image(tags, 'wordcloud.png', fontname='Nanum Gothic Coding')
 
 > PyTagCloud는 [한국어 지원이 되는 버젼](https://github.com/e9t/PyTagCloud)을 사용해야함 (2014년 6월 11일 현재, [pull request](https://github.com/atizo/PyTagCloud/pull/19) 보내놓은 상태).
 
