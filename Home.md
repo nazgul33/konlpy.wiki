@@ -1,5 +1,8 @@
 # This is a Py4J fork of KoNLPy by Lucy Park.
 
+## Download prebuilt egg file for python 2.7
+[konlpy-0.4.4-py2.7.egg](https://github.com/nazgul33/dist/blob/master/konlpy-0.4.4-py2.7.egg?raw=true)
+
 ## This work was done with help of Alex Suh. ( http://chocolab.io )
 
 - you can't attach python thread to jvm due to nature of Py4J
